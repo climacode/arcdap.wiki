@@ -1,0 +1,1 @@
+1. Install [miniconda](https://docs.conda.io/en/latest/miniconda.html). Required to manage Python libraries.
